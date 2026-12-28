@@ -1,0 +1,24 @@
+
+import winsound
+import time
+import random
+
+def bombasticTimer():
+    print("Do you wish to start the funni timer? y/n")
+    usein = input()
+    if usein == 'y':
+        while usein == 'y':
+            timetotimer = random.randint(1, 300)
+            print("The timer has been set to: ", timetotimer, " counting down.")
+            for i in range (timetotimer):
+                print(timetotimer - i)
+                time.sleep(1)
+            print("Time's up :)")
+            beepnumber = 3
+            for i in range (beepnumber):
+                winsound.Beep(1000, 500)
+            print("Do you wish to start the funni timer? y/n")
+            usein = input()
+    return
+
+bombasticTimer()
