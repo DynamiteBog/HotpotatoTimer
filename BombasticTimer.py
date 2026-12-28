@@ -11,7 +11,7 @@ def bombasticTimer():
             timetotimer = random.randint(1, 300)
             print("The timer has been set to: ", timetotimer, " counting down.")
             for i in range (timetotimer):
-                print(timetotimer - i)
+                print(timetotimer - i, "Press 'ctrl + C' to cancel at any time")
                 time.sleep(1)
             print("Time's up :)")
             beepnumber = 3
